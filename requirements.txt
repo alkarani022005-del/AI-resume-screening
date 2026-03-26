@@ -1,0 +1,5 @@
+streamlit
+nltk
+pdfminer.six
+scikit-learn
+sentence-transformers
